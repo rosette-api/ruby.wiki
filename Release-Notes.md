@@ -10,5 +10,7 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 ### 1.1.2 (Develop) ###
+* Unified get_entities and get_entities_linked; get_entities returns a new response model which includes QIDs by default
+* linkEntities option is available to turn off QIDs 
 
 
