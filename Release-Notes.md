@@ -1,7 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.1.2 (Develop) ###
-* Binding reflects unification of '/entities' and '/entities/linked' endpoints; '/entities' returns a new response model which includes QIDs by default
+* Binding reflects unification of `/entities` and `/entities/linked` endpoints; `/entities` returns a new response model which includes QIDs by default
 * get_linked_entities method and resolve_entities parameter are not available anymore (use get_entities instead)
 * linkEntities option is available to turn off QIDs through `api.rosette_options = {linkEntities: false}` 
 
