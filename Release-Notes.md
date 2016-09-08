@@ -1,6 +1,7 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
-### 1.2.1 ###
+### 1.3.1 (Develop) ###
+### 1.3.0 ###
 * api.get_text_embedding added
 
 ### 1.2.0 ###
@@ -15,7 +16,8 @@ These are modifications since the previous release that require changes in your 
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.2.1 ###
+### 1.3.1 (Develop) ###
+### 1.3.0 ###
 * Cleaned up unit tests - no more mock-data
 * Moved http client to Api level to provide connection reuse
 ### 1.2.0 ###
