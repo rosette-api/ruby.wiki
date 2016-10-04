@@ -17,6 +17,9 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 ### 1.3.1 (Develop) ###
+* removed 429 test and retry
+* removed retries internal variable
+
 ### 1.3.0 ###
 * Cleaned up unit tests - no more mock-data
 * Moved http client to Api level to provide connection reuse
