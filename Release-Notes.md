@@ -1,6 +1,9 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.4.1 (Develop) ###
+### 1.4.0 ###
+* api.get_syntax_dependencies added
+
 ### 1.3.0 ###
 * api.get_text_embedding added
 
