@@ -1,6 +1,10 @@
 ## Critical Changes ##
 These are modifications since the previous release that require changes in your calls to the binding.
 ### 1.4.1 (Develop) ###
+* Added api.url_parameters to allow the setting of query parameters.  Example:
+  ```api.url_parameters = { "output" => "rosette" }```
+* Removed all references to entities/linked
+
 ### 1.4.0 ###
 * api.get_syntax_dependencies added
 
@@ -20,6 +24,8 @@ These are modifications since the previous release that require changes in your 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
 ### 1.4.1 (Develop) ###
+* initial round of internal code cleanup
+
 ### 1.4.0 ###
 * removed 429 test and retry
 * removed retries internal variable
