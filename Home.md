@@ -1,4 +1,4 @@
-## Ruby Binding for the Rosette API
+## Rosette API Client Library for Ruby
 Welcome! This is the repo for the ruby binding for the [Rosette API](http://developer.rosette.com). Our goal is to make it as easy as possible for a developer to take advantage of the text analytics capabilities of the Rosette API.
 
 ## Questions?
