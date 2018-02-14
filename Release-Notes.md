@@ -1,5 +1,10 @@
 ## Critical Changes ##
 These are modifications since the previous release that may require changes in your calls to the binding.
+### 1.9.3 (Develop) ###
+
+### 1.9.2 ###
+* Addressed missing files in published gem
+
 ### 1.9.0 ###
 * Multilingual language identification example
 * User Agent includes runtime version
@@ -36,7 +41,7 @@ These are modifications since the previous release that may require changes in y
 
 ## Internal Changes ##
 These changes should not require modifications to your bindings calls, but represent major internal changes, often correlating to Rosette API functional changes indicated [here](https://developer.rosette.com/release-notes).
-### 1.8.1 (Develop) ###
+### 1.9.3 (Develop) ###
 
 ### 1.8.0 ###
 * Added topics to api
