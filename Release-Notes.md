@@ -1,6 +1,11 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.27.1 (16 January 2024)
+- Deprecate genre parameter for `/entities` endpoint (WS-2589)
+- Minimal supported Ruby version is now 3.0.0.
+- Address many `rubocop` complaints
+
 ### 1.14.4
 * Support unfielded addresses and update address example for /address-similarity
 
