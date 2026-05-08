@@ -1,6 +1,16 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.37.0 (8 May 2026)
+- Support Ruby 4.
+- Rebranding.
+- Feature parity
+  - `/name-similarity` and `/address-similarity` accept a `parameters` field to replace a deprecated `rosette_options` field.
+  - Support for `/events` endpoint.
+  - Support for `/record-similarity` endpoint.
+  - `/name-translation` accept a `maximum_results` field.
+  - Names endpoints accept a `gender` field.
+
 ### 1.27.1 (16 January 2024)
 - Deprecate genre parameter for `/entities` endpoint (WS-2589)
 - Minimal supported Ruby version is now 3.0.0.
