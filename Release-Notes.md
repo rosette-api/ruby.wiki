@@ -1,6 +1,9 @@
 ## API Changes
 These are modifications since the previous release that may require changes in your calls to the binding.
 
+### 1.39.0 (06 October 2026)
+- Added support for record similarity comparison method
+
 ### 1.37.0 (8 May 2026)
 - Support Ruby 4.
 - Rebranding.
